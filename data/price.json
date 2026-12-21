@@ -1,20 +1,20 @@
 {
   "symbol": "沪锡结算价 (SN0)",
-  "price": 319430,
+  "price": 319640,
   "unit": "元/吨",
-  "date": "2026-12-18",
-  "updated_at": "2026-12-21 14:40:45",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-22 00:13:37",
   "source": "akshare_sina_futures",
   "detail": {
-    "open": 319790.0,
-    "high": 323590.0,
-    "low": 314370.0,
-    "close": 316650.0,
-    "settle": 319430.0,
-    "volume": 149878,
-    "hold": 32398
+    "open": 316570.0,
+    "high": 325160.0,
+    "low": 313200.0,
+    "close": 322180.0,
+    "settle": 319640.0,
+    "volume": 168878,
+    "hold": 36611
   },
-  "change": -70,
-  "change_rate": -0.02,
-  "trend": "down"
+  "change": 210,
+  "change_rate": 0.07,
+  "trend": "up"
 }
